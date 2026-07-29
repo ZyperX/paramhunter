@@ -1,0 +1,4 @@
+com/paramhunter/engine/AnomalyDetectorTest.class
+com/paramhunter/engine/ChunkSlicerTest.class
+com/paramhunter/engine/ResponseComparerTest.class
+com/paramhunter/engine/CanaryGeneratorTest.class

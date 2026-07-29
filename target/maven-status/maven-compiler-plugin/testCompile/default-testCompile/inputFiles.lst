@@ -1,0 +1,4 @@
+/home/zyperx/BurpExtensions_ZyperX/Parameter-Discovery/ParamHunter/src/test/java/com/paramhunter/engine/CanaryGeneratorTest.java
+/home/zyperx/BurpExtensions_ZyperX/Parameter-Discovery/ParamHunter/src/test/java/com/paramhunter/engine/ChunkSlicerTest.java
+/home/zyperx/BurpExtensions_ZyperX/Parameter-Discovery/ParamHunter/src/test/java/com/paramhunter/engine/AnomalyDetectorTest.java
+/home/zyperx/BurpExtensions_ZyperX/Parameter-Discovery/ParamHunter/src/test/java/com/paramhunter/engine/ResponseComparerTest.java

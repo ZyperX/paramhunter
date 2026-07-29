@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.paramhunter.engine.ResponseComparerTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.paramhunter.engine.ResponseComparerTest
